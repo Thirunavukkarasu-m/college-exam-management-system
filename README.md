@@ -4,6 +4,12 @@ A Flask-based Examination Management System that automates exam scheduling, hall
 
 ---
 
+## 🌐 Live Demo
+
+🚀 https://college-exam-management-system.onrender.com
+
+---
+
 ## 🚀 Features
 
 * Automated Exam Scheduling
@@ -22,8 +28,10 @@ A Flask-based Examination Management System that automates exam scheduling, hall
 * Flask
 * HTML5
 * CSS3
+* Bootstrap 5
 * Pandas
 * OpenPyXL
+* ReportLab
 
 ---
 
@@ -39,11 +47,8 @@ exam-scheduler/
 │   └── Rooms.xlsx
 │
 ├── static/
-│
 ├── templates/
-│
 ├── uploads/
-│
 ├── utils/
 │
 ├── app.py
@@ -73,13 +78,13 @@ Sample files are available in the `sample-files` folder.
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/exam-scheduler.git
+git clone https://github.com/Thirunavukkarasu-m/college-exam-management-system.git
 ```
 
 Move to the project directory:
 
 ```bash
-cd exam-scheduler
+cd college-exam-management-system
 ```
 
 Install dependencies:
@@ -114,7 +119,7 @@ http://127.0.0.1:5000
 
 ## 🎯 Project Objective
 
-To simplify and automate examination management activities by reducing manual work and improving scheduling accuracy.
+To simplify and automate examination management activities by reducing manual work, minimizing scheduling conflicts, and improving examination planning efficiency.
 
 ---
 
@@ -123,6 +128,8 @@ To simplify and automate examination management activities by reducing manual wo
 **Thirunavukkarasu M**
 
 Python Developer | Flask Developer
+
+GitHub: https://github.com/Thirunavukkarasu-m
 
 ---
 
